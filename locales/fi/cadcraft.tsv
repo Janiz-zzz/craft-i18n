@@ -46,6 +46,7 @@
 	A built-in table: editing it keeps an edited copy in the drawing.	Sisäänrakennettu taulukko: muokattu kopio tallennetaan piirustukseen.
 	A dimension style with this name already exists.	Tämänniminen mittatyyli on jo olemassa.
 	A drawing opened from a file keeps that file's format.	Tiedostosta avattu piirustus säilyttää tiedoston muodon.
+	A segment is too small for the tile capture precision.	Jana on liian pieni ruudun kaappauksen tarkkuudelle.
 	A shortcut you give wins over CADCraft's own. Changes apply at once and are kept for next time.	Antamasi pikanäppäin ohittaa CADCraftin oman. Muutokset tulevat voimaan heti ja säilyvät seuraavaan kertaan.
 	A variable name starts with a letter and has only letters, digits and _	Muuttujan nimi alkaa kirjaimella ja sisältää vain kirjaimia, numeroita ja merkkiä _
 	About CADCraft	Tietoja CADCraftista
@@ -56,6 +57,7 @@
 	Add a folder of drawings or a drawing file to use its blocks.	Lisää piirustuskansio tai piirustustiedosto, jotta voit käyttää sen lohkoja.
 	Add Current Scale	Lisää nykyinen mittakaava
 	Add Leader	Lisää johtoviiva
+	Add line family	Lisää viivaperhe
 	Add to Working Set	Lisää työjoukkoon
 	Add Vertex	Lisää kärkipiste
 	Add/Delete Scales...	Lisää/poista mittakaavoja...
@@ -144,6 +146,7 @@
 	Back to CADCraft's shortcut	Palauta CADCraftin pikanäppäin
 	Backup copies are off, so the current file will be replaced.	Varmuuskopiot ovat pois päältä, joten nykyinen tiedosto korvataan.
 	Backup copy	Varmuuskopio
+	Backwards	Takaperin
 	Base	Kanta
 	Baseline spacing	Perusviivamittojen väli
 	Batch Publish	Eräjulkaisu
@@ -168,6 +171,7 @@
 	Blocks Palette	Lohkopaletti
 	Bold	Lihavointi
 	Boolean	Boolen operaatiot
+	Both	Molemmat
 	Bottom center	Alakeski
 	Bottom left	Alavasen
 	Bottom right	Alaoikea
@@ -194,6 +198,8 @@
 	CADCraft keeps these preferences, object snap modes and drafting toggles for your user account and restores them when it starts.	CADCraft säilyttää nämä asetukset, kohdistustilat ja piirtoapuvalinnat käyttäjätililläsi ja palauttaa ne käynnistyessään.
 	Calibrate	Kalibroi
 	Calibrate 3D Mouse	Kalibroi 3D-hiiri
+	Capture hatch tile	Kaappaa viivoitusruutu
+	Capture square tile from drawing	Kaappaa neliöruutu piirustuksesta
 	Cartesian (x, y)	Karteesinen (x, y)
 	Center	Keskipiste
 	Center Line	Keskiviiva
@@ -217,6 +223,7 @@
 	Changes apply at once and are kept for next time.	Muutokset tulevat voimaan heti ja säilyvät seuraavaan kertaan.
 	Check for updates when CADCraft starts	Tarkista päivitykset, kun CADCraft käynnistyy
 	Check for Updates…	Tarkista päivitykset…
+	Check the pattern name, spacing and dash values.	Tarkista kuvion nimi, väli ja katkoviiva-arvot.
 	Choose the command the alias starts.	Valitse komento, jonka alias käynnistää.
 	Circumference	Kehä
 	Clear Command History	Tyhjennä komentohistoria
@@ -266,6 +273,7 @@
 	Computer-aided design and drafting: an open-source, clean-room CAD application written in pure Rust.	Tietokoneavusteinen suunnittelu ja piirtäminen: avoimen lähdekoodin clean room -CAD-sovellus, kirjoitettu puhtaalla Rustilla.
 	Concentric	Samankeskinen
 	Cone	Kartio
+	Constant	Vakio
 	Constraint Bars	Rajoitepalkit
 	Constraint Settings	Rajoiteasetukset
 	Construction Line	Apuviiva
@@ -287,6 +295,7 @@
 	Count	Laske
 	Count List	Laskentaluettelo
 	Count Table	Laskentataulukko
+	Create a custom hatch pattern	Luo mukautettu viivoituskuvio
 	Create backup copy with each save	Luo varmuuskopio jokaisen tallennuksen yhteydessä
 	Create Block	Luo lohko
 	Create New Dimension Style	Uuden mittatyylin luonti
@@ -306,7 +315,8 @@
 	Customize	Mukauta
 	Cut with Base Point	Leikkaa kantapisteen kanssa
 	Cylinder	Lieriö
-	Dashed	Dashed
+	Dash	Viiva
+	Dashes	Katkoviivat
 	Data Extraction...	Tietojen poiminta...
 	Data Link...	Tietolinkki...
 	Datum triangle	Peruskolmio
@@ -377,6 +387,7 @@ menu	Dimension	Mitoitus
 	Dimensional Constraint Parameters	Mittarajoitteiden parametrit
 	Dimensional Constraints	Mittarajoitteet
 	Disassociate Dimensions	Poista mittojen sidonta
+	Discard Changes	Hylkää muutokset
 	Display	Näyttö
 	Display plot styles	Näytä tulostustyylit
 	Do not plot (click: plot)	Ei tulosteta (napsauta: tulosta)
@@ -421,6 +432,7 @@ menu	Draw	Piirrä
 	Edit Command Aliases (PGP)...	Muokkaa komentoaliaksia (PGP)...
 	Edit Mode	Muokkaustila
 	Edit Multileader	Muokkaa monijohtoviivaa
+	Edit Reference	Muokkaa viittausta
 	Edit Reference In-Place	Muokkaa viittausta paikallaan
 	Edit Table Cell	Muokkaa taulukon solua
 	Edit Text	Muokkaa tekstiä
@@ -651,6 +663,7 @@ menu	Draw	Piirrä
 	Interface theme	Käyttöliittymän teema
 	Intersect	Leikkaus
 	Intersection	Leikkauspiste
+	Invalid captured PAT definition	Virheellinen kaapattu PAT-määrittely
 	Inverted	Käänteinen
 	Island	Saareke
 	Island detection	Saarekkeiden tunnistus
@@ -770,6 +783,7 @@ menu	Draw	Piirrä
 	min	min
 	Mirror	Peilaa
 	Misc	Muut
+	Missing captured PAT definition	Kaapattu PAT-määrittely puuttuu
 	MIT OR Apache-2.0. Not affiliated with Autodesk, Inc.	MIT OR Apache-2.0. Ei sidoksissa Autodesk, Inc. -yhtiöön.
 	MODEL	MODEL
 	Model background	Mallin tausta
@@ -795,6 +809,7 @@ menu	Modify	Muuta
 	Multiline text	Monirivinen teksti
 	Multiline Text...	Monirivinen teksti...
 	Multiline...	Moniviiva...
+	Multiline: edit it with Edit Attributes	Monirivinen: muokkaa sitä toiminnolla Muokkaa määritteitä
 	Multiple	Useita
 	Multiple Insert	Monilisäys
 	Multiple Point	Useita pisteitä
@@ -829,10 +844,12 @@ menu	Modify	Muuta
 	New VP Freeze	Jäädytä uusissa NI
 	New...	Uusi...
 	Next Change	Seuraava muutos
+	Next Drawing	Seuraava piirustus
 	No	Ei
 	No alias file loaded. REINIT replaces these aliases with a file's.	Aliastiedostoa ei ole ladattu. REINIT korvaa nämä aliakset tiedoston aliaksilla.
 	No block matches the filter.	Mikään lohko ei vastaa suodatinta.
 	No blocks defined in this drawing.	Tässä piirustuksessa ei ole määritettyjä lohkoja.
+	No complete line segments in the selected tile.	Valitussa ruudussa ei ole kokonaisia janoja.
 	No contributor data was built into this copy.	Tähän kopioon ei ole sisällytetty tekijätietoja.
 	No external references are attached.	Ulkoisia viittauksia ei ole liitetty.
 	No model credits were built into this copy.	Tähän kopioon ei ole sisällytetty mallien tekijätietoja.
@@ -880,6 +897,7 @@ menu	Modify	Muuta
 	Open arrow	Avoin nuoli
 	Open in Block Editor	Avaa lohkoeditorissa
 	Open Library...	Avaa kirjasto...
+	Open Provider File	Avaa toimittajan tiedosto
 	Open Recent	Avaa viimeisimmät
 	Open Sample Drawing	Avaa esimerkkipiirustus
 	Open sample drawing	Avaa esimerkkipiirustus
@@ -931,10 +949,13 @@ menu	Modify	Muuta
 	Paste to Command Line	Liitä komentoriville
 	Paste to Original Coordinates	Liitä alkuperäisiin koordinaatteihin
 	Path Array	Polkusarja
+	Pattern name	Kuvion nimi
 	Percent	Prosentti
 	Period	Piste
 	Perpendicular	Kohtisuora
 	Pick center	Poimi keskipiste
+	Pick two opposite corners for the tile	Valitse ruudun kaksi vastakkaista kulmaa
+	Pick two opposite corners to define the repeating tile	Määritä toistuva ruutu valitsemalla kaksi vastakkaista kulmaa
 	Pickbox size	Poimintaruudun koko
 	Plot	Tulosta
 	Plot (click: do not plot)	Tulostetaan (napsauta: älä tulosta)
@@ -980,6 +1001,7 @@ menu	Modify	Muuta
 	Preview of: {style}	Esikatselu: {style}
 	Preview of: {style} (overrides)	Esikatselu: {style} (ohitukset)
 	Previous Change	Edellinen muutos
+	Previous Drawing	Edellinen piirustus
 	Previous Layer	Edellinen taso
 	Primary Units	Ensisijaiset yksiköt
 	Primitives	Perusmuodot
@@ -1025,6 +1047,7 @@ menu	Modify	Muuta
 	Redraw	Piirrä uudelleen
 	Reference Manager	Viittausten hallinta
 	Reference Name	Viittauksen nimi
+	Reference Nesting Levels	Viittausten sisäkkäisyystasot
 	References: {n}	Viittaukset: {n}
 	Regen	Uudista
 	Regen All	Uudista kaikki
@@ -1036,6 +1059,7 @@ menu	Modify	Muuta
 	Reload	Lataa uudelleen
 	Reload All	Lataa kaikki uudelleen
 	Remove from the list	Poista luettelosta
+	Remove from Working Set	Poista työjoukosta
 	Remove Leader	Poista johtoviiva
 	Remove Style Overrides	Poista tyylin ohitukset
 	Remove the viewport override	Poista näkymäikkunan ohitus
@@ -1085,15 +1109,18 @@ menu	Modify	Muuta
 	Save Block	Tallenna lohko
 	Save Block As	Tallenna lohko nimellä
 	Save cancelled: {path} was not changed.	Tallennus peruttiin: tiedostoa {path} ei muutettu.
+	Save Changes	Tallenna muutokset
 	Save changes to block "{name}"?	Tallennetaanko muutokset lohkoon "{name}"?
 	Save changes to {name}?	Tallennetaanko muutokset kohteeseen {name}?
 	Save Layer State	Tallenna tasotila
 	Save Layout as Template	Tallenna asettelu malliksi
 	Save new drawings as	Tallenna uudet piirustukset muodossa
+	Save pattern	Tallenna kuvio
 	Save Reference Edits	Tallenna viittauksen muutokset
 	Save State	Tallenna tila
 	Save to current style	Tallenna nykyiseen tyyliin
 	Saved Path	Tallennettu polku
+	Saving writes {file}	Tallennus kirjoittaa tiedoston {file}
 	Saving {name} will remove content	Tiedoston {name} tallentaminen poistaa sisältöä
 	Scale List...	Mittakaavaluettelo...
 	Scientific	Tieteellinen
@@ -1178,12 +1205,15 @@ menu	Modify	Muuta
 	Select symmetry line	Valitse symmetria-akseli
 	Select two points	Valitse kaksi pistettä
 	Select using two clicks only	Valitse vain kahdella napsautuksella
+	Selected Objects Effect	Valittujen kohteiden tehoste
 	Selection Area Effect	Valinta-alueen tehoste
 	Selection area opacity:	Valinta-alueen peittävyys:
+	Selection color	Valinnan väri
 	Selection Cycling	Valinnan vuorottelu
 	Selection effect color	Valintatehosteen väri
 	Selection modes	Valintatilat
 	Selection preview	Valinnan esikatselu
+	Selection Preview Effect	Valinnan esikatselun tehoste
 	Selection Preview Filter	Valinnan esikatselusuodatin
 	Send Hatches to Back	Siirrä viivoitukset taakse
 	Send to Back	Siirrä taakse
@@ -1236,6 +1266,7 @@ menu	Modify	Muuta
 	Solid Editing	Umpikappaleiden muokkaus
 	Some of these dimensions take their text height from a fixed-height text style.	Osa näistä mitoista saa tekstin korkeuden kiinteäkorkuisesta tekstityylistä.
 	Space	Välilyönti
+	Spacing	Väli
 	Specified origin	Määritetty origo
 	Specify a point	Määritä piste
 	Specify a scale for the hatch pattern	Määritä viivoituskuvion mittakaava
@@ -1439,10 +1470,12 @@ menu	Modify	Muuta
 	Thaw All Layers	Sulata kaikki tasot
 	Thaw Layer	Sulata taso
 	The aperture is how near the cursor must come to a point for an object snap to find it.	Kohdistusalue määrää, kuinka lähelle pistettä kohdistimen on tultava, jotta objektikohdistus löytää sen.
+	The attributes changed: the value was not applied.	Määritteet muuttuivat: arvoa ei otettu käyttöön.
 	The current file doesn't look whole, so {name} stays as it is and the current file will be replaced.	Nykyinen tiedosto ei näytä ehjältä, joten {name} jätetään ennalleen ja nykyinen tiedosto korvataan.
 	The current file is kept as {name} until the next save.	Nykyinen tiedosto säilytetään nimellä {name} seuraavaan tallennukseen asti.
 	The drawing changed. Close the window and open it again.	Piirustus muuttui. Sulje ikkuna ja avaa se uudelleen.
 	There is nothing here yet.	Täällä ei ole vielä mitään.
+	Thicken	Paksunna
 	Thickness	Paksuus
 	This block is already in the drawing, so its definition is used.	Lohko on jo piirustuksessa, joten sen määritystä käytetään.
 	This drawing	Tämä piirustus
@@ -1514,6 +1547,7 @@ menu	Modify	Muuta
 	Update	Päivitä
 	Update Data Links	Päivitä datalinkit
 	Upper tolerance	Ylätoleranssi
+	Upside down	Ylösalaisin
 	US Survey Feet	US-maanmittausjalat
 	US Survey Inch	US-maanmittaustuuma
 	US Survey Mile	US-maanmittausmaili
@@ -1522,6 +1556,7 @@ menu	Modify	Muuta
 	Use for this layout	Käytä tässä asettelussa
 	Use object linetype	Käytä objektin viivatyyppiä
 	Use object lineweight	Käytä objektin viivanpaksuutta
+	Use spaces between dashes: positive draws, negative skips, zero marks a dot.	Erota katkoviiva-arvot välilyönneillä: positiivinen piirtää, negatiivinen ohittaa, nolla merkitsee pisteen.
 	Use System Setting	Käytä järjestelmän asetusta
 	Use the style's value	Käytä tyylin arvoa
 	User	Käyttäjä
@@ -1560,6 +1595,7 @@ menu	View	Näytä
 	When no command is active	Kun komentoa ei ole käynnissä
 	While a command runs, a quick click is Enter and a longer click opens the shortcut menu.	Komennon aikana nopea napsautus on Enter ja pidempi napsautus avaa pikavalikon.
 	While a command runs:	Komennon ollessa käynnissä:
+	Who Has	Kenellä auki
 	Whole words	Kokonaiset sanat
 	Width factor	Leveyskerroin
 	Window <	Ikkuna <
@@ -1605,6 +1641,7 @@ menu	View	Näytä
 	{name}: {distance} < {angle}°	{name}: {distance} < {angle}°
 @plural	{n} commit|{n} commits	{n} kommitti|{n} kommittia
 @plural	{n} contributor|{n} contributors	{n} osallistuja|{n} osallistujaa
+	{n} in the working set	Työjoukossa: {n}
 	{n} more warnings; see the command line.	{n} varoitusta lisää; katso komentoriviltä.
 	{property}: that value can't be used here.	{property}: arvoa ei voi käyttää tässä.
 	ƒx  New User Parameter	ƒx  Uusi käyttäjäparametri
