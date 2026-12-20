@@ -315,7 +315,7 @@
 @id	fontDetails.source	Lähde
 @id	fontDetails.stylesFact	Tyylit
 @id	fontDetails.updatingSystemFonts	Päivitetään järjestelmäfontteja
-@id	fontLibrary.tagScript	Kirjoitusjärjestelmä
+@id	fontLibrary.tagScript	Kaunokirjoitus
 	Fonts Already in the Library	Fontit ovat jo kirjastossa
 	Fonts already in the library	Fontit ovat jo kirjastossa
 	Fonts in files and folders whose names start with a dot.	Fontit tiedostoissa ja kansioissa, joiden nimi alkaa pisteellä.
@@ -710,7 +710,7 @@
 	Saved searches go here	Tallennetut haut tulevat tänne
 	Saved {pages} as {file}.	{pages} tallennettiin tiedostoon {file}.
 	Scientific inferiors	Tieteelliset alaindeksit
-	Script	Kaunokirjoitus
+	Script	Kirjoitusjärjestelmä
 	Script & handwriting	Kaunokirjoitus ja käsiala
 	Script and handwriting fonts, to make text look written by hand.	Kaunokirjoitus- ja käsialafontit, joilla teksti näyttää käsin kirjoitetulta.
 	Script display type, where flourishes should show at word ends without colliding.	Kaunokirjoitusotsikot, joissa koukeroiden on näyttävä sanojen lopussa törmäämättä.
@@ -917,8 +917,8 @@
 	Type to preview…	Esikatsele kirjoittamalla…
 	U+{code}  glyph {gid}  ·  {count}	U+{code}  glyyfi {gid}  ·  {count}
 	U+{code}  ·  {count}	U+{code}  ·  {count}
-	Ultra Condensed	Erittäin kapea
-	Ultra Expanded	Erittäin leveä
+	Ultra Condensed	Äärimmäisen kapea
+	Ultra Expanded	Äärimmäisen leveä
 	Unavailable	Ei käytettävissä
 @plural	Undo can put back {n} of them.|Undo can put back {n} of them.	Kumoa voi palauttaa niistä {n}.|Kumoa voi palauttaa niistä {n}.
 	Undo Move to Trash	Kumoa siirto Roskakoriin

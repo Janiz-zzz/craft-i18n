@@ -679,7 +679,7 @@ button state	Hit	Osuma
 	Inter + JetBrains Mono (craft-fonts, {size} KB)	Inter + JetBrains Mono (craft-fonts, {size} kt)
 	Interface font	Käyttöliittymän fontti
 	Interface scale	Käyttöliittymän skaala
-	It is an independent project, not affiliated with or endorsed by Adobe. Bundled fonts and Rust crates keep their own permissive licences, listed below.	Tämä on itsenäinen projekti, joka ei ole Adoben omistama tai hyväksymä. Mukana tulevilla fonteilla ja Rust-paketeilla on omat sallivat lisenssinsä, jotka luetellaan alla.
+	It is an independent project, not affiliated with or endorsed by Adobe. Bundled fonts and Rust crates keep their own permissive licences, listed below.	Tämä on itsenäinen projekti, joka ei ole sidoksissa Adobeen eikä Adoben hyväksymä. Mukana tulevilla fonteilla ja Rust-paketeilla on omat sallivat lisenssinsä, jotka luetellaan alla.
 	it is larger than {size} MB	se on suurempi kuin {size} Mt
 	Item to find	Etsittävä kohde
 	Item to replace with	Korvaava kohde
@@ -801,7 +801,7 @@ left channel	L	V
 	Move 9-Slice Guide	Siirrä 9-jaon apuviivaa
 	Move Armature	Siirrä luurankoa
 	Move Camera	Siirrä kameraa
-	Move colour stop	Siirrä värikohtaä
+	Move colour stop	Siirrä värikohtaa
 	Move down	Siirrä alas
 	Move Envelope Point	Siirrä verhokäyrän pistettä
 	Move Handle	Siirrä kahvaa

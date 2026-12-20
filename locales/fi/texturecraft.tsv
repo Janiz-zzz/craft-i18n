@@ -391,7 +391,7 @@
 	Geometry and UVs only	Vain geometria ja UV:t
 	Geometry mask	Geometriamaski
 	GGX specular with height-correlated Smith visibility, Lambert diffuse, split-sum image-based lighting with spherical-harmonics irradiance and horizon fading.	GGX-heijastus korkeuskorreloidulla Smith-näkyvyydellä, Lambert-diffuusi, split-sum-kuvapohjainen valaistus pallokoordinaattiharmonisella irradianssilla ja horisonttihäivytyksellä.
-	gloss	kiilto
+	gloss	kiiltävyys
 	Glossiness	Kiiltävyys
 	Glossiness from roughness	Kiiltävyys karheudesta
 	glTF binary with textures	glTF-binääri tekstuureineen
