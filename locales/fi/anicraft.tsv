@@ -703,7 +703,7 @@ button state	Hit	Osuma
 	Keyframe at {frame} · {frames} · {elements}	Avainruutu kohdassa {frame} · {frames} · {elements}
 	Keyframes Only	Vain avainruudut
 	Keys go to the movie	Näppäimet menevät elokuvalle
-	Knockout	Tyrmäys
+	Knockout	Lävistys
 left channel	L	V
 	label “{label}”	nimike ”{label}”
 	Last frame	Viimeinen ruutu

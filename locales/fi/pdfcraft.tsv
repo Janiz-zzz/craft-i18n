@@ -1622,6 +1622,7 @@ certificate	Key usage	Avaimen käyttö
 	Manual duplex needs one reverse side for each front.	Manual duplex needs one reverse side for each front.
 	March	Maaliskuu
 calendar date	March	maaliskuuta
+	Margins	Reunukset
 	Margins (in)	Reunukset (in)
 	Mark all	Merkitse kaikki
 	Mark as artifact	Merkitse artefaktiksi
@@ -1666,6 +1667,7 @@ calendar date	May	toukokuuta
 	metadata	metatiedot
 	Microsoft Word (.docx)	Microsoft Word (.docx)
 	Middle	Keskikohta
+	Midpoint	Keskipiste
 	Midpoints	Keskipisteet
 	minimum	minimi
 	Mirror	Mirror

@@ -288,8 +288,8 @@
 	Font preview server	Fonttien esikatselupalvelin
 	Font previews are unavailable	Fonttien esikatselut eivät ole käytettävissä
 	Font sources	Fonttilähteet
-	Font store	Fonttikauppa
-	font store	fonttikauppa
+	Font store	Fonttivarasto
+	font store	fonttivarasto
 	Fontconfig cache	Fontconfig-välimuisti
 	FontCraft opens when you log in and turns your active fonts back on.	FontCraft avautuu, kun kirjaudut sisään, ja ottaa aktiiviset fonttisi taas käyttöön.
 	FontCraft opens when you sign in to this computer.	FontCraft avautuu, kun kirjaudut tälle tietokoneelle.
@@ -812,7 +812,7 @@
 	Symbols, maths & emoji	Symbolit, matematiikka ja emojit
 	System fontconfig cache	Järjestelmän fontconfig-välimuisti
 	System fonts	Järjestelmäfontit
-	System fonts and the font store's fonts can't be moved: only fonts in the library's folders can.	Järjestelmäfontteja ja fonttikaupan fontteja ei voi siirtää: vain kirjaston kansioissa olevia fontteja voi.
+	System fonts and the font store's fonts can't be moved: only fonts in the library's folders can.	Järjestelmäfontteja ja fonttivaraston fontteja ei voi siirtää: vain kirjaston kansioissa olevia fontteja voi.
 	System fonts are removed with your system's own font tools.	Järjestelmäfontit poistetaan järjestelmän omilla fonttityökaluilla.
 	Tables, forms and text in capitals, where figures should line up with the letters around them.	Taulukot, lomakkeet ja versaaliteksti, joissa numeroiden on oltava linjassa ympäröivien kirjainten kanssa.
 	Tables, prices, timers and any numbers that change in place or must align.	Taulukot, hinnat, ajastimet ja kaikki numerot, jotka muuttuvat paikallaan tai joiden on oltava tasattuina.
@@ -872,7 +872,7 @@
 	the {table} table can't be read	taulukkoa {table} ei voi lukea
 	the {table} table is missing	taulukko {table} puuttuu
 	the {table} table lies outside the file	taulukko {table} on tiedoston ulkopuolella
-	Their system fonts and the font store's fonts stay where they are.	Niiden järjestelmäfontit ja fonttikaupan fontit pysyvät paikallaan.
+	Their system fonts and the font store's fonts stay where they are.	Niiden järjestelmäfontit ja fonttivaraston fontit pysyvät paikallaan.
 	there is no backup to restore	palautettavaa varmuuskopiota ei ole
 	These are the fonts on this computer	Nämä ovat tämän tietokoneen fontit
 	These files can't be activated.	Näitä tiedostoja ei voi aktivoida.
