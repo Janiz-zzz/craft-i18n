@@ -184,7 +184,7 @@
 	Box filled	Täytetty neliö
 	Break	Katkaise kohdasta
 	Break At Point	Katkaise pisteestä
-	Break-line Symbol	Katkoviivasymboli
+	Break-line Symbol	Katkaisuviivan symboli
 	Bring Above Objects	Tuo objektien yläpuolelle
 	Bring Annotations to Front	Tuo merkinnät eteen
 	built-in	sisäänrakennettu
@@ -447,7 +447,7 @@ menu	Draw	Piirrä
 	End X	Loppu X
 	End Y	Loppu Y
 	Endpoint	Päätepiste
-	Engineering	Insinööri
+	Engineering	Tekninen
 	ENTER	Enter-näppäin
 	Enter a fit data option	Valitse sovituspisteiden vaihtoehto
 	Enter a pattern name	Anna kuvion nimi
@@ -776,7 +776,7 @@ menu	Draw	Piirrä
 	Middle center	Keskikeski
 	Middle left	Keskivasen
 	Middle right	Keskioikea
-	Midpoint	Keskipiste
+	Midpoint	Puolivälipiste
 	Miles	Mailit
 	milliseconds	millisekuntia
 	Mils	Milsit
